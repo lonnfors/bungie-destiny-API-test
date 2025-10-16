@@ -1,0 +1,15 @@
+# Bungie API client
+pydest
+
+# Environment variables
+python-dotenv
+
+# Data processing
+pandas
+numpy
+
+# HTTP requests
+requests
+
+# Web UI
+streamlit
